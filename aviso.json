@@ -1,9 +1,9 @@
 {
   "version": "2.0.5",
   "mensaje": "AgendaBus 2.0.5. Si se te cerraba la app al guardar un turno, era por tener muchos avisos puestos: ya está arreglado, y los avisos que no llegaban ya llegan. Los servicios especiales se reconocen como tu línea —la SE866 es la 866—, así que se acabó el traslado de estación que no tocaba. El refuerzo nocturno va por número, del 1 al 50, y los de nuevo ingreso ya tienen su cuadrante en el perfil. El permiso retribuido se dice con horas, «estuve fuera de tal a tal», y la app ajusta sola lo que no trabajaste. Y el cuadro del correturnos ya no se estira sobre 2027, que cambia a 50 semanas. Más: la baja interrumpe la vacación, el LDE ganado sale en Días generados y el calendario anual ya respeta los cambios de libre.",
-  "recado": "",
-  "recadoId": "",
-  "imagen": "https://mariofdez86-hue.github.io/agendabus-avisos/imagenes/1000411400-20261121-1322.jpg",
+  "recado": "Los correturnos de linea para el 2027 no tienen el plan de trabajo de 50 semanas, por lo cual no se puede meter en la agenda un plan de trabajo de 40 semanas en una libranza de 50 semanas. La app ya está preparada para cuando suban los nuevos planes de trabajo. Gracias a todos!",
+  "recadoId": "Plan de correturnos",
+  "imagen": "",
   "urlAndroid": "https://play.google.com/store/apps/details?id=com.agendaemt.app",
   "urlIos": "https://apps.apple.com/app/agendabus/id6793064170"
 }
