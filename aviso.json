@@ -1,8 +1,8 @@
 {
   "version": "2.0.8",
   "mensaje": "Antes de actualizar, hazte una copia de seguridad: Ajustes, Copia de seguridad, Guardar copia. Son diez segundos. Ya está AgendaBus 2.0.8 en Google Play y en la App Store. El aviso para pedir un día ya puede sonar como una alarma, aunque tengas el móvil en silencio, y ya no se pierde si reinicias el móvil. Están las libranzas de 2027 de los de nuevo ingreso, que pasan de cinco grupos a cincuenta: el número que tenías no es el que te toca, míralo en el cuadrante nuevo y cámbialo en tu perfil. Si te han cambiado de grupo de libres, la cabecera del Calendario ya dice el bueno. Los 180 € de la noche del 24 y el 31 ya se cobran enteros con 7 horas entre las 22:00 y las 7:00. Un festivo dentro de tus vacaciones ya no te cuenta dos días, y los días que te salen de un cambio ya no cuentan para el L29. Las nóminas que se quedaban en un hueco que no existe ya se pueden borrar. Y el Convenio trae la prima de productividad, el cambio de categorías y las horas que se reducen. Gracias a los compañeros que han reportado fallos: media lista sale de ahí.",
-  "recado": "",
-  "recadoId": "",
+  "recado": "Sobre el cuadro de correturnos de línea de 50 semanas: lo tengo localizado. La app comprueba el cuadro contra tus libranzas antes de usarlo y esa comprobación está siendo demasiado estricta, por eso 2027 te sale en blanco. Lo dejo arreglado para la próxima actualización, que espero subir este fin de semana. No tienes que hacer nada: el cuadro ya lo tienes dentro, solo habrá que darle a Autocompletar en la Agenda. Gracias por avisar.",
+  "recadoId": "recado-20261218-0013",
   "imagen": "",
   "urlAndroid": "https://play.google.com/store/apps/details?id=com.agendaemt.app",
   "urlIos": "https://apps.apple.com/app/agendabus/id6793064170"
