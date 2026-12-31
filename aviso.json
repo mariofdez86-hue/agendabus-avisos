@@ -1,8 +1,8 @@
 {
   "version": "2.1.1",
   "mensaje": "Antes de actualizar, hazte una copia: Ajustes, Copia de seguridad, Guardar copia.\n\nYa está la 2.1.1 en Google Play y en la App Store:\n• Botón nuevo en Mi Perfil: «Me cambia el turno». Mete ahí el plan de 2027, paso a paso.\n• El búho del 24 y el 31 que entra antes de las 22:00 cobra la noche.\n• Compara tu calendario con el del búho, el nocturno, las universitarias o el BGV.\n• Las capturas del portal se leen mucho mejor.\n• La paga extra ya no cuenta días de más.\n\n¿Dudas con el plan nuevo? Más, Soporte · Telegram, y escribe «plan nuevo».",
-  "recado": "",
-  "recadoId": "",
+  "recado": "🎉 ¡Feliz año 2027!\n\nGracias por usar AgendaBus y por contarnos lo que falla y lo que se puede mejorar. Muchas de las cosas nuevas han salido de vosotros.\n\nQue este año traiga salud, buenos turnos y muchos libres. Y a los que os ha tocado trabajar esta noche o hoy, ¡gracias y buen servicio!\n\nUn abrazo,\nMario",
+  "recadoId": "feliz-2027",
   "imagen": "",
   "urlAndroid": "https://play.google.com/store/apps/details?id=com.agendaemt.app",
   "urlIos": "https://apps.apple.com/app/agendabus/id6793064170"
